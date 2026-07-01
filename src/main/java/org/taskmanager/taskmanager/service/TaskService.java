@@ -1,14 +1,10 @@
 package org.taskmanager.taskmanager.service;
 
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.PutMapping;
 import org.taskmanager.taskmanager.model.Task;
 import org.taskmanager.taskmanager.repository.TaskRepository;
 
 import java.util.List;
-import java.util.ArrayList;
-
 
 @Service
 public class TaskService {
